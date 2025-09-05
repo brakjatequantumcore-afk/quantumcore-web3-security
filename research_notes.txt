@@ -1,0 +1,2 @@
+Exploring neuro-symbolic and quantum-field inspired computation models.
+Potential impact on predictive AI.
